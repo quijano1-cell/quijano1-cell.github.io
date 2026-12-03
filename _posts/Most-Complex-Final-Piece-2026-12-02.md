@@ -37,7 +37,7 @@ Buzzer
 7 Snaps
 
 ### Blind Bandit Paper Prototype
-![Blind Bandit Paper Prototype] (https://quijano1-cell.github.io/assets/img/BlindBanditSweatshit.pdf)
+![Blind Bandit Paper Prototype](https://quijano1-cell.github.io/assets/img/BlindBanditSweatshit.pdf)
 
 ### Two Tips/Tricks for Past Self
 Use small pieces of conductive thread and keep the stitching simple to keep it from tangling and wasting any conductive thread.
