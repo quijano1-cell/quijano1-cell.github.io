@@ -9,20 +9,6 @@ mathjax: true
 author: Cambell Quijano
 ---
 
-
-Code submitted to Moodle (this is the most complex of your Project Pieces, there will be code)
-Project Piece meets Project constraints (see Project Proposal).
-Creativity.
-Complexity.
-Title, Description is convincing & motivating.
-Materials list is comprehensive
-Paper prototype correctness, legibility
-Photo of alligator prototype working
-Photos of 2+ stages of Project Piece working
-2 tips to your past self
-Citations of any resources used
-Post on your Course/Project Website.
-
 # The Blind Bandit Sweatshirt
 This sweatshirt is inspired by Toph Beifong, the greatest Earth bender of all time. Toph is blind and uses the sense of touch to be able to fight and react
 to fire nation attacks. When the heat sensor is warm the lights will start flashing, and when the light sensor is dark the sweatshirt will play a song. 
