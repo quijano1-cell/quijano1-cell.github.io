@@ -1,12 +1,14 @@
 ---
 layout: post
 title:  Most Complex Circuitry Piece of Avatar Collection
-subtitle: assets/img/Appajoke.jpeg
+Subtitle: Graded Blog Post #15
+thumbnail-img: assets/img/Appajoke.jpeg
 gh-repo: quijano1-cell/beautiful-jekyll
 comments: true
 mathjax: true
 author: Cambell Quijano
 ---
+
 
 Code submitted to Moodle (this is the most complex of your Project Pieces, there will be code)
 Project Piece meets Project constraints (see Project Proposal).
