@@ -2,7 +2,7 @@
 layout: post
 title:  Final Circuitry Piece of Avatar Collection
 Subtitle: Graded Blog Post #16
-thumbnail-img: assets/img/Appajoke.jpeg
+thumbnail-img: assets/img/avector.jpeg
 gh-repo: quijano1-cell/beautiful-jekyll
 comments: true
 mathjax: true
@@ -26,12 +26,12 @@ conductive thread
 ![Spirit Fish Alligator Clips](https://quijano1-cell.github.io/assets/img/spiritfishalligatorclips.jpg)
 
 ### Spirit Fish LEDS gif
-![Spirit Fish LED](https://quijano1-cell.github.io/assets/img/spiritfishtwo.gif)
+![Spirit Fish LED](https://quijano1-cell.github.io/assets/img/spiritfishone.gif)
 Note: It is hard to tell in the video but the intended effect is a kinda of dance battle. It will be easier to tell if you look at the code.
 Also the yellow LED doesn't really show up on the video all that well but it does work.
 
 ### Spirit Fish LED gif
-![Spirit Fish LED](https://quijano1-cell.github.io/)
+![Spirit Fish LED](https://quijano1-cell.github.io/assets/img/spiritfishtwo.gif)
 
 ### Two Tips/Tricks for Past Self
 Use small pieces of conductive thread and keep the stitching simple to keep it from tangling and wasting any conductive thread.
