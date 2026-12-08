@@ -27,6 +27,8 @@ conductive thread
 
 ### Spirit Fish LEDS gif
 ![Spirit Fish LED](https://quijano1-cell.github.io/assets/img/spiritfishone.gif)
+
+
 Note: It is hard to tell in the video but the intended effect is a kinda of dance battle. It will be easier to tell if you look at the code.
 Also the yellow LED doesn't really show up on the video all that well but it does work.
 
