@@ -48,10 +48,11 @@ It shows that electronics do not have to be cold or clunky, they can be cozy, pe
 For me, it started with a simple wish to see my favorite cartoon come to life, and The Avatar Cycle is how I made that happen.
 
 ### Links to Blog Posts
+#### Simplest Piece
 https://quijano1-cell.github.io/2026-11-17-Simple-Circuitry-Piece/
-
+#### Spirit Fish Pillow
 https://quijano1-cell.github.io/2026-12-08-Spirit-Fish-Pillow/
-
+#### Blind Bandit Sweatshirt
 https://quijano1-cell.github.io/2026-12-02-Most-Complex-Final-Piece/
 
 # My Final Thoughts
