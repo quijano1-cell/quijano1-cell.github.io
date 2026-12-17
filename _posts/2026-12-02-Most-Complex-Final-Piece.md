@@ -32,6 +32,9 @@ Buzzer
 
 ### Blind Bandit LEDS
 ![Blind Bandit LED](https://quijano1-cell.github.io/assets/img/MostcomplexLEDs.gif)
+
+
+
 Note: It is hard to tell in the video but the intended effect is a slow build of the lights, big bright flash, and then turns off. It is
 supposed to look like an explosion.
 
