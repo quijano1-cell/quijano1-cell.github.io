@@ -49,7 +49,9 @@ For me, it started with a simple wish to see my favorite cartoon come to life, a
 
 ### Links to Blog Posts
 https://quijano1-cell.github.io/2026-11-17-Simple-Circuitry-Piece/
+
 https://quijano1-cell.github.io/2026-12-08-Spirit-Fish-Pillow/
+
 https://quijano1-cell.github.io/2026-12-02-Most-Complex-Final-Piece/
 
 # My Final Thoughts
