@@ -22,7 +22,7 @@ Buzzer
 7 Snaps
 
 ### Blind Bandit Paper Prototype
-![Blind Bandit Paper Prototype](https://quijano1-cell.github.io/assets/img/Updatedmostcomplexprototype.jpg)
+![Blind Bandit Paper Prototype](https://quijano1-cell.github.io/assets/img/FinalBlindbanditprototype.pdf)
 
 ### Blind Bandit Alligator Clips
 ![Blind Bandit Alligator Clips](https://quijano1-cell.github.io/assets/img/mostcomplexalligator.JPG)
